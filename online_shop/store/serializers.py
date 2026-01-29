@@ -3,8 +3,6 @@ from rest_framework.permissions import IsAuthenticated, IsAuthenticatedOrReadOnl
 from .models import (UserProfile, Category, SubCategory, Product,
                      ProductImage, Review, Cart, CartItem)
 from rest_framework import serializers
-
-
 from rest_framework_simplejwt.tokens import RefreshToken
 from django.contrib.auth import authenticate
 
